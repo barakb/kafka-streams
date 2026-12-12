@@ -4,7 +4,7 @@ import  com.github.davidmc24.gradle.plugin.avro.*
 plugins {
 	id("org.springframework.boot") version "2.5.4"
 	id("io.spring.dependency-management") version "1.0.11.RELEASE"
-	kotlin("jvm") version "1.5.21"
+	kotlin("jvm") version "1.9.25"
 	kotlin("plugin.spring") version "1.5.21"
 	id("com.github.davidmc24.gradle.plugin.avro") version "1.2.1"
 }
